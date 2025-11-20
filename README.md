@@ -1,7 +1,7 @@
-# 🛒 Inventory and Sales Management System
+# 🛒ShopAssist- Inventory and Sales Management System
 
 ## 📘 Project Overview
-The **Inventory and Sales Management System** is a web-based application designed to streamline inventory tracking and sales management processes. The system helps businesses automate product management, stock updates, and sales tracking to improve efficiency and reduce manual errors.
+The **ShopAssist** is a web-based application designed to streamline inventory tracking and sales management processes. The system helps businesses automate product management, stock updates, and sales tracking to improve efficiency and reduce manual errors.
 
 ---
 
